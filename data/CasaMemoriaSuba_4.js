@@ -1,0 +1,1 @@
+var json_CasaMemoriaSuba_4 = {"type":"FeatureCollection","name":"CasaMemoriaSuba_4","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","nombre":"Casa Memoria Suba","Descripción":""},"geometry":{"type":"Point","coordinates":[-74.108537569254395,4.740493494098988]}}]}
